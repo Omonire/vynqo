@@ -5,9 +5,12 @@ import { fileURLToPath } from 'node:url';
 import { config } from './config.js';
 import * as db from './db.js';
 import * as linkedin from './linkedin.js';
+import * as payments from './payments.js';
+import { PLANS } from './plans.js';
 import { sendMessage } from './telegram.js';
 import { startBot } from './bot.js';
 import { startScheduler } from './scheduler.js';
+import { logError, recentErrors } from './log.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BRAND_DIR = path.join(ROOT, 'brand');
@@ -100,6 +103,7 @@ function statusPage(res) {
     ['Telegram bot link', Boolean(config.telegramBotUsername), config.telegramBotUsername ? `@${config.telegramBotUsername}` : 'set TELEGRAM_BOT_USERNAME'],
     ['AI', true, config.ai.apiKey ? 'live' : 'mock (AI_API_KEY is not set)'],
     ['LinkedIn', linkedin.isConfigured()],
+    ['Payments (Paystack)', payments.isConfigured(), payments.isConfigured() ? `currency ${config.paystack.currency}` : 'set PAYSTACK_SECRET_KEY and PUBLIC_URL'],
     ['Public URL', Boolean(config.publicUrl)],
   ];
   const list = rows
@@ -108,12 +112,22 @@ function statusPage(res) {
       return `<li>${name}: ${state}${note ? ` (${escapeHtml(note)})` : ''}</li>`;
     })
     .join('');
+  const errors = recentErrors(5);
+  const errorBlock = errors.length
+    ? `<h2>Recent errors</h2><ul>${errors.map((err) => `<li><code>${escapeHtml(err.scope)}</code> ${escapeHtml(err.at)}: ${escapeHtml(err.message)}</li>`).join('')}</ul>`
+    : '<p>No errors logged.</p>';
   page(
     res,
     200,
     'Vynqo is running',
-    `<p>This server runs the web page, the Telegram bot and the LinkedIn login.</p>
+    `<p>This server runs the web page, the Telegram bot, the LinkedIn login and Paystack payments.</p>
 <ul>${list}</ul>
+<h2>Webhooks and links</h2>
+<ul>
+<li>Paystack webhook: <code>${escapeHtml(config.publicUrl ? `${config.publicUrl}/pay/webhook` : '<PUBLIC_URL>/pay/webhook')}</code></li>
+<li>LinkedIn redirect URL: <code>${escapeHtml(config.publicUrl ? `${config.publicUrl}/linkedin/callback` : '<PUBLIC_URL>/linkedin/callback')}</code></li>
+</ul>
+${errorBlock}
 <p>Open Telegram and send <code>/help</code> to your bot.</p>
 <p><a href="/">Landing page</a> · <a href="/health">/health</a></p>`,
   );
@@ -160,12 +174,30 @@ async function linkedinCallback(res, url) {
       sendMessage(
         user.telegram_id,
         `LinkedIn connected as ${profile.name}.\n\nNow send /ideas or /write <topic>.`,
-      ).catch((err) => console.error('Telegram notify after link failed:', err.message));
+      ).catch((err) => logError('telegram notify after link', err));
     }
     return page(res, 200, 'LinkedIn connected', `<p>Connected as <strong>${escapeHtml(profile.name)}</strong>. You can close this tab and go back to Telegram.</p>`);
   } catch (err) {
-    console.error('LinkedIn callback error:', err.message);
+    logError('linkedin callback', err);
     return page(res, 500, 'LinkedIn connection failed', `<p>${escapeHtml(err.message)}</p><p>Send <code>/connect</code> in Telegram to try again.</p>`);
+  }
+}
+
+async function payCallback(res, url) {
+  const reference = url.searchParams.get('reference') || url.searchParams.get('trxref');
+  if (!reference) {
+    return page(res, 400, 'Missing payment reference', '<p>Send <code>/subscription</code> in Telegram to try again.</p>');
+  }
+  if (!payments.isConfigured()) {
+    return page(res, 503, 'Payments are not set up', '<p>Add <code>PAYSTACK_SECRET_KEY</code> and <code>PUBLIC_URL</code> to <code>.env</code>, then restart Vynqo.</p>');
+  }
+  try {
+    const result = await payments.verifyPayment(reference);
+    const name = PLANS[result.planKey]?.name || result.planKey;
+    return page(res, 200, 'Payment complete', `<p>Your <strong>${escapeHtml(name)}</strong> plan is active. You can close this tab and go back to Telegram.</p>`);
+  } catch (err) {
+    logError('paystack callback', err);
+    return page(res, 400, 'Payment not complete', `<p>${escapeHtml(err.message)}</p><p>Send <code>/subscription</code> in Telegram to try again.</p>`);
   }
 }
 
@@ -173,10 +205,42 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 }
 
+function json(res, status, body) {
+  res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8' });
+  res.end(JSON.stringify(body));
+}
+
+function readBody(req, limit = 1_000_000) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let size = 0;
+    req.on('data', (chunk) => {
+      size += chunk.length;
+      if (size > limit) {
+        reject(new Error('Body is too large'));
+        req.destroy();
+        return;
+      }
+      chunks.push(chunk);
+    });
+    req.on('end', () => resolve(Buffer.concat(chunks)));
+    req.on('error', reject);
+  });
+}
+
 async function route(req, res) {
   const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-  if (req.method !== 'GET' && req.method !== 'HEAD') return page(res, 405, 'Method not allowed', '<p>Only GET is supported.</p>');
   const pathname = url.pathname;
+
+  // Paystack sends POST events with a signature over the raw body.
+  if (pathname === '/pay/webhook') {
+    if (req.method !== 'POST') return json(res, 405, { ok: false, message: 'Use POST.' });
+    const raw = await readBody(req);
+    const result = await payments.handleWebhook(raw, req.headers);
+    return json(res, result.status, { ok: result.status === 200, message: result.message });
+  }
+
+  if (req.method !== 'GET' && req.method !== 'HEAD') return page(res, 405, 'Method not allowed', '<p>Only GET is supported.</p>');
   if (pathname === '/') return landingPage(res);
   if (pathname === '/landing.css' || pathname === '/favicon.ico') {
     return staticFile(res, PUBLIC_DIR, pathname === '/favicon.ico' ? 'favicon.ico' : 'landing.css')
@@ -199,12 +263,15 @@ async function route(req, res) {
           botUsername: config.telegramBotUsername || null,
           ai: config.ai.apiKey ? 'live' : 'mock',
           linkedin: linkedin.isConfigured(),
+          paystack: payments.isConfigured(),
         }),
       );
     case '/linkedin/connect':
       return linkedinConnect(res, url);
     case '/linkedin/callback':
       return linkedinCallback(res, url);
+    case '/pay/callback':
+      return payCallback(res, url);
     default:
       return page(res, 404, 'Not found', '<p>Nothing here. Go to <a href="/">/</a>.</p>');
   }
@@ -212,7 +279,7 @@ async function route(req, res) {
 
 const server = http.createServer((req, res) => {
   route(req, res).catch((err) => {
-    console.error('Request error:', err.message);
+    logError('request', err);
     if (!res.headersSent) page(res, 500, 'Server error', '<p>Something went wrong. Check the server logs.</p>');
   });
 });
@@ -224,7 +291,7 @@ server.listen(config.port, '0.0.0.0', () => {
     return;
   }
   const controller = new AbortController();
-  startBot(controller.signal).catch((err) => console.error('Bot stopped:', err.message));
+  startBot(controller.signal).catch((err) => logError('bot', err));
   startScheduler();
   const stop = () => {
     controller.abort();
