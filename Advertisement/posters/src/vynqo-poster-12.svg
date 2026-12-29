@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
 <defs>
-    <radialGradient id="gpv" cx="0.88" cy="0.05" r="0.72"><stop offset="0" stop-color="#D2FB73" stop-opacity="0.6"/><stop offset="1" stop-color="#D2FB73" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gpi" cx="0.04" cy="0.96" r="0.7"><stop offset="0" stop-color="#A091FF" stop-opacity="0.18"/><stop offset="1" stop-color="#A091FF" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#0B0D14" fill-opacity="0.08"/></pattern>
+    <radialGradient id="gpv" cx="0.88" cy="0.05" r="0.72"><stop offset="0" stop-color="#3D5CFF" stop-opacity="0.6"/><stop offset="1" stop-color="#3D5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gpi" cx="0.04" cy="0.96" r="0.7"><stop offset="0" stop-color="#3399FF" stop-opacity="0.18"/><stop offset="1" stop-color="#3399FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#050816" fill-opacity="0.08"/></pattern>
   </defs>
-  <rect width="1080" height="1350" fill="#F8F6F0"/>
+  <rect width="1080" height="1350" fill="#FFFFFF"/>
   <rect width="1080" height="1350" fill="url(#gpv)"/>
   <rect width="1080" height="1350" fill="url(#gpi)"/>
   <rect width="1080" height="1350" fill="url(#dots)"/>
 <g transform="translate(76, 62) scale(0.90625)">
-  <rect width="64" height="64" rx="18" fill="#1B2033"/>
-  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
-  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+  <rect width="64" height="64" rx="18" fill="#0F1736"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#0A2BFF" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#0A2BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#0084FF"/>
 </g>
-<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#0B0D14" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
-<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#3D4560" text-anchor="end" letter-spacing="0.08em">12 / 20</text>
+<text x="150" y="103" font-family="Plus Jakarta Sans" font-size="36" font-weight="700" fill="#050816" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#0A2BFF" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#3D4560" text-anchor="end" letter-spacing="0.08em">12 / 20</text>
 
-<circle cx="1010" cy="130" r="210" fill="none" stroke="#0B0D14" stroke-width="2" opacity="0.08"/>
-<circle cx="1010" cy="130" r="320" fill="none" stroke="#0B0D14" stroke-width="2" opacity="0.06" stroke-dasharray="4 14"/>
-<circle cx="86" cy="215" r="6" fill="#6250E6" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#1B2033" text-anchor="start" letter-spacing="0.16em">A NOTE ON POSTING</text>
-<text x="72" y="468" font-family="Sora" font-size="140" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.05em">Consistency</text>
-<rect x="66" y="516" width="436" height="130" rx="18" fill="#C4F24F" stroke="none" stroke-width="1"/>
-<text x="74" y="622" font-family="Sora" font-size="140" font-weight="800" fill="#06070B" text-anchor="start" letter-spacing="-0.05em">beats</text>
-<text x="74" y="772" font-family="Sora" font-size="140" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.05em">intensity.</text>
-<text x="80" y="888" font-family="Manrope" font-size="35" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em"><tspan x="80" dy="0">One good post a week beats five in one night.</tspan><tspan x="80" dy="53">Vynqo keeps your rhythm alive.</tspan></text>
-<rect x="76" y="1066" width="450" height="86" rx="43" fill="#06070B" stroke="none" stroke-width="2"/><text x="301" y="1118.52" font-family="Manrope" font-size="28" font-weight="700" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Start on Telegram →</text>
+<circle cx="1010" cy="130" r="210" fill="none" stroke="#050816" stroke-width="2" opacity="0.08"/>
+<circle cx="1010" cy="130" r="320" fill="none" stroke="#050816" stroke-width="2" opacity="0.06" stroke-dasharray="4 14"/>
+<circle cx="86" cy="215" r="6" fill="#0066CC" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#0F1736" text-anchor="start" letter-spacing="0.16em">A NOTE ON POSTING</text>
+<text x="72" y="468" font-family="Plus Jakarta Sans" font-size="140" font-weight="800" fill="#050816" text-anchor="start" letter-spacing="-0.05em">Consistency</text>
+<rect x="66" y="516" width="436" height="130" rx="18" fill="#0A2BFF" stroke="none" stroke-width="1"/>
+<text x="74" y="622" font-family="Plus Jakarta Sans" font-size="140" font-weight="800" fill="#02040A" text-anchor="start" letter-spacing="-0.05em">beats</text>
+<text x="74" y="772" font-family="Plus Jakarta Sans" font-size="140" font-weight="800" fill="#050816" text-anchor="start" letter-spacing="-0.05em">intensity.</text>
+<text x="80" y="888" font-family="Inter" font-size="35" font-weight="500" fill="#0F1736" text-anchor="start" letter-spacing="-0.02em"><tspan x="80" dy="0">One good post a week beats five in one night.</tspan><tspan x="80" dy="53">Vynqo keeps your rhythm alive.</tspan></text>
+<rect x="76" y="1066" width="450" height="86" rx="43" fill="#02040A" stroke="none" stroke-width="2"/><text x="301" y="1118.52" font-family="Inter" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0em">Start on Telegram →</text>
 
-<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#DDD6C2" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
-<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#3D4560" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
-<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#0B0D14" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#DCE3F5" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Inter" font-size="23" font-weight="600" fill="#3D4560" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Inter" font-size="23" font-weight="700" fill="#050816" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
 </svg>
