@@ -95,6 +95,25 @@ The composition runs in two modes:
 
 The soundtrack in `make-audio.mjs` is also original: an additive pad, plucked arpeggio, sub bass, soft kick, hats, scene risers, impacts and bells, all synthesised in plain Node and written as a 48 kHz stereo WAV. Scene cuts line up with the video cuts at 3.2, 6.4, 9.6 and 12.8 s.
 
+## Export all assets
+
+Run this from the repo root to pack every finished asset into one zip:
+
+```bash
+npm run export:ads                          # writes export/vynqo-ad-assets.zip
+node scripts/export-ads.mjs --out /path/to/file.zip
+```
+
+The zip has one top folder, `vynqo-ad-assets/`:
+
+- `README.md`: this file
+- `posters/vynqo-poster-01.png` ... `-20.png`: the 20 finished posters (1080 x 1350)
+- `posters/src/vynqo-poster-01.svg` ... `-20.svg`: the SVG sources
+- `video/`: both MP4 videos, both poster JPGs, and `vynqo-promo.wav`
+- `brand/`: `logo.svg`, `logo-mark.svg`, `logo-wordmark.svg`, `tokens.json`, `tokens.css`, and `fonts/` (Sora, Manrope, JetBrains Mono)
+
+The script uses only Node built-ins and reads the files already in the repo. It does not need Playwright, ffmpeg or `npm install`. The `export/` folder is in `.gitignore`, so the zip is not committed.
+
 ## Rebuilding
 
 Requirements: Node 22.13+, ffmpeg in `PATH`, and a Chromium for Playwright.

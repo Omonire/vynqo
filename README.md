@@ -42,6 +42,7 @@ Full setup, bot commands, API details and limits: [docs/](docs/README.md).
 - **Brand tokens:** [brand/tokens.json](brand/tokens.json) and the generated `brand/tokens.css`. Fonts and logos are in `brand/`. Rebuild CSS with `node scripts/build-tokens.mjs`.
 - **Web page:** `public/index.html` + `public/landing.css`, served by `src/server.js` at `/`.
 - **Advertisement:** [Advertisement/README.md](Advertisement/README.md) — 20 posters (PNG + SVG), two promo videos with music (square and vertical), the audio track, and the Framer Motion + ffmpeg studio that builds them.
+- **Export all ad media:** `npm run export:ads` writes `export/vynqo-ad-assets.zip`. The zip holds the posters, video covers, video files, soundtrack, brand logos, tokens and fonts. No dependencies needed.
 
 ## Checks
 
