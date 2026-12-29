@@ -1,52 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
 <defs>
-    <radialGradient id="gv" cx="0.12" cy="0.06" r="0.78"><stop offset="0" stop-color="#C4F24F" stop-opacity="0.20"/><stop offset="1" stop-color="#C4F24F" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gvi" cx="0.94" cy="0.96" r="0.85"><stop offset="0" stop-color="#7E6BFF" stop-opacity="0.34"/><stop offset="1" stop-color="#7E6BFF" stop-opacity="0"/></radialGradient>
-    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#F8F6F0" fill-opacity="0.06"/></pattern>
+    <radialGradient id="gv" cx="0.12" cy="0.06" r="0.78"><stop offset="0" stop-color="#0A2BFF" stop-opacity="0.20"/><stop offset="1" stop-color="#0A2BFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gvi" cx="0.94" cy="0.96" r="0.85"><stop offset="0" stop-color="#0084FF" stop-opacity="0.34"/><stop offset="1" stop-color="#0084FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#FFFFFF" fill-opacity="0.06"/></pattern>
   </defs>
-  <rect width="1080" height="1350" fill="#0B0D14"/>
+  <rect width="1080" height="1350" fill="#050816"/>
   <rect width="1080" height="1350" fill="url(#gv)"/>
   <rect width="1080" height="1350" fill="url(#gvi)"/>
   <rect width="1080" height="1350" fill="url(#dots)"/>
 <g transform="translate(76, 62) scale(0.90625)">
-  <rect width="64" height="64" rx="18" fill="#1B2033"/>
-  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
-  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+  <rect width="64" height="64" rx="18" fill="#0F1736"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#0A2BFF" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#0A2BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#0084FF"/>
 </g>
-<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
-<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#A6ADC4" text-anchor="end" letter-spacing="0.08em">05 / 20</text>
+<text x="150" y="103" font-family="Plus Jakarta Sans" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#0A2BFF" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#8A94B8" text-anchor="end" letter-spacing="0.08em">05 / 20</text>
 
-<circle cx="86" cy="215" r="6" fill="#D2FB73" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0.16em">TELEGRAM COMMANDS</text>
-<text x="76" y="356" font-family="Sora" font-size="92" font-weight="800" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.045em">Your whole</text>
-<text x="76" y="460" font-family="Sora" font-size="92" font-weight="800" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.045em">LinkedIn workflow.</text>
-<text x="76" y="564" font-family="Sora" font-size="92" font-weight="800" fill="#C4F24F" text-anchor="start" letter-spacing="-0.045em">One chat.</text>
-<rect x="76" y="648" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="684" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/start</text>
-<text x="376" y="684" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Set up your voice</text>
-<line x1="76" y1="716" x2="1004" y2="716" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-<rect x="76" y="732" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="768" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/ideas</text>
-<text x="376" y="768" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Get 3 post ideas</text>
-<line x1="76" y1="800" x2="1004" y2="800" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-<rect x="76" y="816" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="852" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/write &lt;topic&gt;</text>
-<text x="376" y="852" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Draft a post about anything</text>
-<line x1="76" y1="884" x2="1004" y2="884" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-<rect x="76" y="900" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="936" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/connect</text>
-<text x="376" y="936" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Link your LinkedIn</text>
-<line x1="76" y1="968" x2="1004" y2="968" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-<rect x="76" y="984" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="1020" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/status</text>
-<text x="376" y="1020" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Plan, usage and queue</text>
-<line x1="76" y1="1052" x2="1004" y2="1052" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
-<rect x="76" y="1068" width="264" height="54" rx="16" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
-<text x="102" y="1104" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0em">/plan</text>
-<text x="376" y="1104" font-family="Manrope" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Compare plans and limits</text>
-<line x1="76" y1="1136" x2="1004" y2="1136" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<circle cx="86" cy="215" r="6" fill="#3D5CFF" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0.16em">TELEGRAM COMMANDS</text>
+<text x="76" y="356" font-family="Plus Jakarta Sans" font-size="92" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.045em">Your whole</text>
+<text x="76" y="460" font-family="Plus Jakarta Sans" font-size="92" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.045em">LinkedIn workflow.</text>
+<text x="76" y="564" font-family="Plus Jakarta Sans" font-size="92" font-weight="800" fill="#0A2BFF" text-anchor="start" letter-spacing="-0.045em">One chat.</text>
+<rect x="76" y="648" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="684" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/start</text>
+<text x="376" y="684" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Set up your voice</text>
+<line x1="76" y1="716" x2="1004" y2="716" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<rect x="76" y="732" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="768" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/ideas</text>
+<text x="376" y="768" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Get 3 post ideas</text>
+<line x1="76" y1="800" x2="1004" y2="800" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<rect x="76" y="816" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="852" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/write &lt;topic&gt;</text>
+<text x="376" y="852" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Draft a post about anything</text>
+<line x1="76" y1="884" x2="1004" y2="884" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<rect x="76" y="900" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="936" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/connect</text>
+<text x="376" y="936" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Link your LinkedIn</text>
+<line x1="76" y1="968" x2="1004" y2="968" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<rect x="76" y="984" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="1020" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/status</text>
+<text x="376" y="1020" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Plan, usage and queue</text>
+<line x1="76" y1="1052" x2="1004" y2="1052" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+<rect x="76" y="1068" width="264" height="54" rx="16" fill="#0A1028" stroke="#1A2450" stroke-width="1.5"/>
+<text x="102" y="1104" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace" font-size="25" font-weight="600" fill="#3D5CFF" text-anchor="start" letter-spacing="0em">/plan</text>
+<text x="376" y="1104" font-family="Inter" font-size="30" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Compare plans and limits</text>
+<line x1="76" y1="1136" x2="1004" y2="1136" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
 
-<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
-<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#A6ADC4" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
-<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#F8F6F0" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#1A2450" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Inter" font-size="23" font-weight="600" fill="#8A94B8" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Inter" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
 </svg>
