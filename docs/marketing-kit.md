@@ -71,7 +71,7 @@ Use these as starting points. Adjust to your own voice. Do not add claims that a
 - **Schedule:** "You do not need to be at your desk at 9 a.m. Pick a time in Telegram. Vynqo publishes it for you."
 - **Plans:** "Free: 3 posts a month. Pro: $4.99 for 30. Pro Plus: $9.99 for 120 plus every new feature. Start free, move up when you are ready."
 
-Keep captions honest: payments are not connected in this build, so do not sell paid plans as self-serve checkout yet.
+Keep captions honest: upgrades run inside Telegram with `/subscription` through Paystack. Test the paid flow in Paystack test mode before you sell paid plans.
 
 ## Rebuilding
 
