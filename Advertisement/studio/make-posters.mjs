@@ -13,28 +13,28 @@ const srcDir = path.join(posterDir, 'src');
 fs.mkdirSync(srcDir, { recursive: true });
 
 const fonts = {
-  Sora: fs.readFileSync(path.join(ROOT, 'brand/fonts/Sora.ttf')).toString('base64'),
-  Manrope: fs.readFileSync(path.join(ROOT, 'brand/fonts/Manrope.ttf')).toString('base64'),
+  'Plus Jakarta Sans': fs.readFileSync(path.join(ROOT, 'brand/fonts/PlusJakartaSans.ttf')).toString('base64'),
+  Inter: fs.readFileSync(path.join(ROOT, 'brand/fonts/Inter.ttf')).toString('base64'),
 };
 // SVG sources stay light by default (fonts are referenced by name). Set SVG_EMBED_FONTS=1
 // to write self-contained SVGs with Sora, Manrope and JetBrains Mono embedded as base64.
 const embedFonts = process.env.SVG_EMBED_FONTS === '1';
 
 function fontCss(urls) {
-  return `@font-face{font-family:'Sora';src:url(${urls.Sora}) format('truetype');font-weight:100 800;}` +
-    `@font-face{font-family:'Manrope';src:url(${urls.Manrope}) format('truetype');font-weight:200 800;}` +
-    `@font-face{font-family:'JetBrains Mono';src:url(${urls.Mono}) format('truetype');font-weight:100 800;}`;
+  return `@font-face{font-family:'Plus Jakarta Sans';src:url(${urls['Plus Jakarta Sans']}) format('truetype');font-weight:200 800;}` +
+    `@font-face{font-family:'Inter';src:url(${urls.Inter}) format('truetype');font-weight:100 900;}` +
+    `@font-face{font-family:'IBM Plex Mono';src:url(${urls.Mono}) format('truetype');font-weight:400 700;}`;
 }
 
 const svgFontCss = fontCss({
-  Sora: `data:font/ttf;base64,${fonts.Sora}`,
-  Manrope: `data:font/ttf;base64,${fonts.Manrope}`,
-  Mono: `data:font/ttf;base64,${fs.readFileSync(path.join(ROOT, 'brand/fonts/JetBrainsMono.ttf')).toString('base64')}`,
+  'Plus Jakarta Sans': `data:font/ttf;base64,${fonts['Plus Jakarta Sans']}`,
+  Inter: `data:font/ttf;base64,${fonts.Inter}`,
+  Mono: `data:font/ttf;base64,${fs.readFileSync(path.join(ROOT, 'brand/fonts/IBMPlexMono.ttf')).toString('base64')}`,
 });
 const htmlFontCss = fontCss({
-  Sora: `url('file://${path.join(ROOT, 'brand/fonts/Sora.ttf')}')`,
-  Manrope: `url('file://${path.join(ROOT, 'brand/fonts/Manrope.ttf')}')`,
-  Mono: `url('file://${path.join(ROOT, 'brand/fonts/JetBrainsMono.ttf')}')`,
+  'Plus Jakarta Sans': `url('file://${path.join(ROOT, 'brand/fonts/PlusJakartaSans.ttf')}')`,
+  Inter: `url('file://${path.join(ROOT, 'brand/fonts/Inter.ttf')}')`,
+  Mono: `url('file://${path.join(ROOT, 'brand/fonts/IBMPlexMono.ttf')}')`,
 });
 
 const embedSvgFonts = (svg) => svg.replace(/(<svg[^>]*>)/, `$1<style>${svgFontCss}</style>`);
