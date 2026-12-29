@@ -88,7 +88,7 @@ Realistic total: about 2 weeks to a paid pilot, if the LinkedIn app and Paystack
 - `LINKEDIN_API_VERSION=202611` is unverified. Change it if LinkedIn rejects the header.
 - Plan feature split is not enforced (only post count).
 - Company page posting, growth analytics, automatic retry of a failed post, non-UTC time zones, image posts.
-- **Brand:** the handoff proposes new colours (Electric Blue `#0A2BFF`, Bright Blue `#0084FF`, Deep Blue `#00009B`, Midnight `#050816`, White) and fonts (Plus Jakarta Sans, Inter, IBM Plex Mono). The build uses ink/paper/volt/violet and Sora/Manrope/JetBrains Mono. The new palette is not applied yet. A switch means new tokens, logos, landing page CSS, and re-rendering the 20 posters and 2 videos.
+- **Brand:** rebranded to the proposed blue identity. Tokens, logos, landing page CSS and ad studio source now use Midnight/Electric Blue/Bright Blue/Deep Blue and Plus Jakarta Sans/Inter/IBM Plex Mono. The finished poster PNGs and promo MP4s in the repo were generated before the rebrand; run `npm run export:ads` after rebuilding them (`cd Advertisement/studio && npm run posters && npm run video`) to refresh the export zip.
 
 ## Recommendation
 
