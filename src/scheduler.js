@@ -1,6 +1,7 @@
 import * as db from './db.js';
 import * as linkedin from './linkedin.js';
 import { sendMessage } from './telegram.js';
+import { logError } from './log.js';
 
 // LinkedIn's API cannot schedule posts. This loop publishes due posts on time.
 // The publisher can be replaced in tests.
@@ -15,7 +16,7 @@ export function setPublisher(fn) {
 export function startScheduler(intervalMs = 30000) {
   if (timer) return;
   timer = setInterval(() => {
-    tick().catch((err) => console.error('Scheduler error:', err.message));
+    tick().catch((err) => logError('scheduler', err));
   }, intervalMs);
   timer.unref?.();
 }
@@ -29,7 +30,7 @@ async function notify(telegramId, text) {
   try {
     await sendMessage(telegramId, text);
   } catch (err) {
-    console.error('Notify failed:', err.message);
+    logError('publish notify', err);
   }
 }
 
@@ -50,12 +51,21 @@ export async function tick() {
         continue;
       }
       try {
-        await publisher(user, post.content);
-        db.updatePost(post.id, { status: 'published', published_at: new Date().toISOString(), error: null });
+        const result = await publisher(user, post.content);
+        db.updatePost(post.id, {
+          status: 'published',
+          published_at: new Date().toISOString(),
+          linkedin_post_id: typeof result === 'string' ? result.slice(0, 200) : null,
+          error: null,
+        });
         await notify(post.telegram_id, `Published to LinkedIn: ${label}`);
       } catch (err) {
+        logError('publish', err);
         db.updatePost(post.id, { status: 'failed', error: err.message });
-        await notify(post.telegram_id, `I could not publish ${label}.\n${err.message}\nIf your LinkedIn login expired, send /connect to link it again.`);
+        await notify(
+          post.telegram_id,
+          `I could not publish ${label}.\n${err.message}\nIf your LinkedIn login expired, send /connect to link it again.`,
+        );
       }
     }
   } finally {

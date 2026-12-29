@@ -1,4 +1,5 @@
 import { config } from './config.js';
+import { logError } from './log.js';
 
 const apiUrl = (method) => `https://api.telegram.org/bot${config.telegramToken}/${method}`;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -42,17 +43,17 @@ export async function poll(handler, signal) {
       const res = await fetch(apiUrl('getUpdates') + `?timeout=25&offset=${offset}`, { signal });
       const data = await res.json().catch(() => ({}));
       if (!data.ok) {
-        console.error('Telegram getUpdates error:', data.description || res.status);
+        logError('telegram getUpdates', data.description || res.status);
         await sleep(3000);
         continue;
       }
       for (const update of data.result) {
         offset = update.update_id + 1;
-        handler(update).catch((err) => console.error('Update handler error:', err.message));
+        handler(update).catch((err) => logError('update handler', err));
       }
     } catch (err) {
       if (signal.aborted) break;
-      console.error('Telegram polling error:', err.message);
+      logError('telegram polling', err);
       await sleep(3000);
     }
   }

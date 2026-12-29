@@ -29,4 +29,14 @@ export const config = {
     apiVersion: (process.env.LINKEDIN_API_VERSION || '202611').trim(),
     stateSecret: (process.env.STATE_SECRET || process.env.LINKEDIN_CLIENT_SECRET || 'dev-secret').trim(),
   },
+  paystack: {
+    secretKey: (process.env.PAYSTACK_SECRET_KEY || '').trim(),
+    // Optional whsec_... signing secret. When empty, the older x-paystack-signature header is checked with the secret key.
+    webhookSecret: (process.env.PAYSTACK_WEBHOOK_SECRET || '').trim(),
+    currency: (process.env.PAYSTACK_CURRENCY || 'USD').trim().toUpperCase(),
+    planCodes: {
+      pro: (process.env.PAYSTACK_PLAN_PRO || '').trim(),
+      elite: (process.env.PAYSTACK_PLAN_ELITE || '').trim(),
+    },
+  },
 };
