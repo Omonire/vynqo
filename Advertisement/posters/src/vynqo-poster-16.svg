@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+    <linearGradient id="gd" x1="0" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#0B0D14"/><stop offset="0.55" stop-color="#1B2033"/><stop offset="1" stop-color="#4A3BBB"/></linearGradient>
+    <radialGradient id="gv" cx="0.1" cy="0.05" r="0.7"><stop offset="0" stop-color="#C4F24F" stop-opacity="0.16"/><stop offset="1" stop-color="#C4F24F" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#F8F6F0" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#gd)"/>
+  <rect width="1080" height="1350" fill="url(#gv)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
+<g transform="translate(76, 62) scale(0.90625)">
+  <rect width="64" height="64" rx="18" fill="#1B2033"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+</g>
+<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#B9BED4" text-anchor="end" letter-spacing="0.08em">16 / 20</text>
+
+<circle cx="86" cy="215" r="6" fill="#D2FB73" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0.16em">PERSONALISED ONBOARDING</text>
+<text x="76" y="322" font-family="Sora" font-size="100" font-weight="800" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.045em">Tell Vynqo</text>
+<text x="76" y="432" font-family="Sora" font-size="100" font-weight="800" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.045em">who you are.</text>
+<text x="76" y="542" font-family="Sora" font-size="100" font-weight="800" fill="#C4F24F" text-anchor="start" letter-spacing="-0.045em">Once.</text>
+<rect x="76" y="610" width="560" height="68" rx="26" fill="#1B2033" stroke="#272D47" stroke-width="1.5"/><text x="106" y="654" font-family="Manrope" font-size="28" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Hi, I&#39;m Vynqo. What is your name?</text>
+<rect x="874" y="692" width="130" height="68" rx="26" fill="#C4F24F" stroke="none" stroke-width="1"/><text x="902" y="736" font-family="Manrope" font-size="28" font-weight="700" fill="#06070B" text-anchor="start" letter-spacing="-0.02em">Ada.</text>
+<rect x="76" y="774" width="300" height="68" rx="26" fill="#1B2033" stroke="#272D47" stroke-width="1.5"/><text x="106" y="818" font-family="Manrope" font-size="28" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">What do you do?</text>
+<rect x="694" y="856" width="310" height="68" rx="26" fill="#C4F24F" stroke="none" stroke-width="1"/><text x="722" y="900" font-family="Manrope" font-size="28" font-weight="700" fill="#06070B" text-anchor="start" letter-spacing="-0.02em">Product manager.</text>
+<rect x="76" y="938" width="420" height="68" rx="26" fill="#1B2033" stroke="#272D47" stroke-width="1.5"/><text x="106" y="982" font-family="Manrope" font-size="28" font-weight="500" fill="#DDE0EC" text-anchor="start" letter-spacing="-0.02em">Topics you write about?</text>
+<rect x="504" y="1020" width="500" height="68" rx="26" fill="#C4F24F" stroke="none" stroke-width="1"/><text x="532" y="1064" font-family="Manrope" font-size="28" font-weight="700" fill="#06070B" text-anchor="start" letter-spacing="-0.02em">Product, career, leadership.</text>
+<text x="80" y="1150" font-family="Manrope" font-size="30" font-weight="500" fill="#B9BED4" text-anchor="start" letter-spacing="-0.02em">Then Vynqo writes in your voice.</text>
+
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="rgba(248,246,240,0.16)" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#B9BED4" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#F8F6F0" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+    <radialGradient id="gpv" cx="0.88" cy="0.05" r="0.72"><stop offset="0" stop-color="#D2FB73" stop-opacity="0.6"/><stop offset="1" stop-color="#D2FB73" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gpi" cx="0.04" cy="0.96" r="0.7"><stop offset="0" stop-color="#A091FF" stop-opacity="0.18"/><stop offset="1" stop-color="#A091FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#0B0D14" fill-opacity="0.08"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="#F8F6F0"/>
+  <rect width="1080" height="1350" fill="url(#gpv)"/>
+  <rect width="1080" height="1350" fill="url(#gpi)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
+<g transform="translate(76, 62) scale(0.90625)">
+  <rect width="64" height="64" rx="18" fill="#1B2033"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+</g>
+<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#0B0D14" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#3D4560" text-anchor="end" letter-spacing="0.08em">10 / 20</text>
+
+<circle cx="86" cy="215" r="6" fill="#6250E6" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#1B2033" text-anchor="start" letter-spacing="0.16em">YOU STAY IN CONTROL</text>
+<text x="74" y="356" font-family="Sora" font-size="96" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.04em">You approve.</text>
+<text x="74" y="468" font-family="Sora" font-size="96" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.04em">Vynqo publishes.</text>
+<rect x="788" y="212" width="216" height="48" rx="24" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="896" y="242.8" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#F8F6F0" text-anchor="middle" letter-spacing="0.08em">YOUR CALL</text>
+<text x="80" y="548" font-family="Manrope" font-size="34" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Nothing goes out without your tap.</text>
+<rect x="76" y="592" width="928" height="556" rx="40" fill="#06070B" stroke="none" stroke-width="1"/>
+<text x="116" y="650" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0.12em">DRAFT PREVIEW</text>
+<text x="116" y="708" font-family="Manrope" font-size="29" font-weight="500" fill="#E3E6F0" text-anchor="start" letter-spacing="-0.02em"><tspan x="116" dy="0">I stopped writing for the algorithm.</tspan><tspan x="116" dy="44">I started writing for one person.</tspan><tspan x="116" dy="44">One idea per post. A short first line.</tspan><tspan x="116" dy="44">A real question at the end.</tspan></text>
+<rect x="116" y="884" width="848" height="74" rx="37" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="540" y="930.52" font-family="Manrope" font-size="28" font-weight="700" fill="#06070B" text-anchor="middle" letter-spacing="0em">Approve and schedule</text>
+<rect x="116" y="978" width="160" height="56" rx="28" fill="#1B2033" stroke="#3A4262" stroke-width="1.5"/><text x="196" y="1013.82" font-family="Manrope" font-size="23" font-weight="600" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Post now</text><rect x="288" y="978" width="160" height="56" rx="28" fill="#1B2033" stroke="#3A4262" stroke-width="1.5"/><text x="368" y="1013.82" font-family="Manrope" font-size="23" font-weight="600" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Edit</text><rect x="460" y="978" width="160" height="56" rx="28" fill="#1B2033" stroke="#3A4262" stroke-width="1.5"/><text x="540" y="1013.82" font-family="Manrope" font-size="23" font-weight="600" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Refine</text><rect x="632" y="978" width="160" height="56" rx="28" fill="#1B2033" stroke="#3A4262" stroke-width="1.5"/><text x="712" y="1013.82" font-family="Manrope" font-size="23" font-weight="600" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Regen</text><rect x="804" y="978" width="160" height="56" rx="28" fill="#1B2033" stroke="#3A4262" stroke-width="1.5"/><text x="884" y="1013.82" font-family="Manrope" font-size="23" font-weight="600" fill="#F8F6F0" text-anchor="middle" letter-spacing="0em">Skip</text>
+<text x="116" y="1096" font-family="Manrope" font-size="25" font-weight="500" fill="#A6ADC4" text-anchor="start" letter-spacing="-0.02em">Five buttons. One decision. Yours.</text>
+
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#DDD6C2" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#3D4560" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#0B0D14" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+</svg>

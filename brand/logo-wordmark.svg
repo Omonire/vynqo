@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140" role="img" aria-label="Vynqo">
+  <style>
+    .vq-word { font-family: 'Sora', 'Manrope', system-ui, sans-serif; font-weight: 700; font-size: 112px; letter-spacing: -0.05em; fill: #F8F6F0; }
+    .vq-dot { fill: #C4F24F; }
+  </style>
+  <text class="vq-word" x="6" y="108">vynqo</text>
+  <circle class="vq-dot" cx="352" cy="98" r="11"/>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "vynqo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vynqo MVP: AI LinkedIn posts in your voice, managed from Telegram.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "for f in src/*.js scripts/*.js; do node --check \"$f\" || exit 1; done && echo 'syntax ok'",
+    "smoke": "node scripts/smoke.js"
+  }
+}

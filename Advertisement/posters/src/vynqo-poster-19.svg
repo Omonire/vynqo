@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+    <radialGradient id="gpv" cx="0.88" cy="0.05" r="0.72"><stop offset="0" stop-color="#D2FB73" stop-opacity="0.6"/><stop offset="1" stop-color="#D2FB73" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gpi" cx="0.04" cy="0.96" r="0.7"><stop offset="0" stop-color="#A091FF" stop-opacity="0.18"/><stop offset="1" stop-color="#A091FF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#0B0D14" fill-opacity="0.08"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="#F8F6F0"/>
+  <rect width="1080" height="1350" fill="url(#gpv)"/>
+  <rect width="1080" height="1350" fill="url(#gpi)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
+<g transform="translate(76, 62) scale(0.90625)">
+  <rect width="64" height="64" rx="18" fill="#1B2033"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+</g>
+<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#0B0D14" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#3D4560" text-anchor="end" letter-spacing="0.08em">19 / 20</text>
+
+<circle cx="86" cy="215" r="6" fill="#6250E6" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#1B2033" text-anchor="start" letter-spacing="0.16em">TWO WAYS TO POST</text>
+<text x="74" y="336" font-family="Sora" font-size="100" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.045em">Posting takes</text>
+<text x="74" y="444" font-family="Sora" font-size="100" font-weight="800" fill="#0B0D14" text-anchor="start" letter-spacing="-0.045em">minutes. Or one</text>
+<rect x="66" y="462" width="470" height="108" rx="16" fill="#C4F24F" stroke="none" stroke-width="1"/>
+<text x="74" y="556" font-family="Sora" font-size="100" font-weight="800" fill="#06070B" text-anchor="start" letter-spacing="-0.045em">message.</text>
+<rect x="76" y="636" width="448" height="470" rx="32" fill="#EFEBDD" stroke="#DDD6C2" stroke-width="2"/>
+<rect x="556" y="636" width="448" height="470" rx="32" fill="#06070B" stroke="none" stroke-width="1"/>
+<text x="112" y="700" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#272D47" text-anchor="start" letter-spacing="0.12em">THE OLD WAY</text>
+<text x="592" y="700" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" fill="#D2FB73" text-anchor="start" letter-spacing="0.12em">WITH VYNQO</text>
+<circle cx="128" cy="756" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="766" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Open LinkedIn</text>
+<circle cx="128" cy="814" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="824" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Find an idea</text>
+<circle cx="128" cy="872" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="882" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Draft. Delete.</text>
+<circle cx="128" cy="930" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="940" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Draft again</text>
+<circle cx="128" cy="988" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="998" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Edit for 30 minutes</text>
+<circle cx="128" cy="1046" r="6" fill="#FF6F4D" stroke="none" stroke-width="2"/><text x="154" y="1056" font-family="Manrope" font-size="28" font-weight="500" fill="#1B2033" text-anchor="start" letter-spacing="-0.02em">Forget to post</text>
+<circle cx="608" cy="756" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="766" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Send /ideas</text>
+<circle cx="608" cy="814" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="824" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Pick one</text>
+<circle cx="608" cy="872" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="882" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Read the draft</text>
+<circle cx="608" cy="930" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="940" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Tap approve</text>
+<circle cx="608" cy="988" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="998" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Pick a time</text>
+<circle cx="608" cy="1046" r="6" fill="#C4F24F" stroke="none" stroke-width="2"/><text x="634" y="1056" font-family="Manrope" font-size="28" font-weight="500" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Done. It&#39;s live.</text>
+<text x="540" y="1168" font-family="Manrope" font-size="30" font-weight="600" fill="#1B2033" text-anchor="middle" letter-spacing="-0.02em">One way takes an evening. The other takes a tap.</text>
+
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#DDD6C2" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#3D4560" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#0B0D14" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+</svg>

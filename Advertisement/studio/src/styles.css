@@ -1,0 +1,92 @@
+@font-face {
+  font-family: 'Sora';
+  src: url('../../../brand/fonts/Sora.ttf') format('truetype');
+  font-weight: 100 800;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('../../../brand/fonts/Manrope.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: block;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../../../brand/fonts/JetBrainsMono.ttf') format('truetype');
+  font-weight: 100 800;
+  font-display: block;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #06070b;
+  color: #f8f6f0;
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+body.capture {
+  overflow: hidden;
+  background: #06070b;
+}
+
+body.preview {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px 96px;
+}
+
+.preview-shell {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6), 0 0 0 1px #272d47;
+}
+
+.preview-ui {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(18, 21, 34, 0.92);
+  border: 1px solid #272d47;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  font-size: 13px;
+  z-index: 100;
+}
+.preview-ui button {
+  font: inherit;
+  font-weight: 700;
+  color: #06070b;
+  background: #c4f24f;
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.preview-ui a {
+  color: #a6adc4;
+  text-decoration: none;
+  font-weight: 600;
+}
+.preview-ui a:hover { color: #f8f6f0; }
+.preview-ui input[type='range'] {
+  width: min(38vw, 360px);
+  accent-color: #c4f24f;
+}
+.preview-ui .time {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  color: #a6adc4;
+  min-width: 88px;
+  text-align: right;
+}

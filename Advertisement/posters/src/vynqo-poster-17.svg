@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+    <radialGradient id="gv" cx="0.12" cy="0.06" r="0.78"><stop offset="0" stop-color="#C4F24F" stop-opacity="0.20"/><stop offset="1" stop-color="#C4F24F" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gvi" cx="0.94" cy="0.96" r="0.85"><stop offset="0" stop-color="#7E6BFF" stop-opacity="0.34"/><stop offset="1" stop-color="#7E6BFF" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.7" fill="#F8F6F0" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="#0B0D14"/>
+  <rect width="1080" height="1350" fill="url(#gv)"/>
+  <rect width="1080" height="1350" fill="url(#gvi)"/>
+  <rect width="1080" height="1350" fill="url(#dots)"/>
+<g transform="translate(76, 62) scale(0.90625)">
+  <rect width="64" height="64" rx="18" fill="#1B2033"/>
+  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#C4F24F" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#C4F24F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="45.5" r="4.5" fill="#7E6BFF"/>
+</g>
+<text x="150" y="103" font-family="Sora" font-size="36" font-weight="700" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.05em">vynqo</text><circle cx="258.144" cy="100.921" r="3.78" fill="#C4F24F" stroke="none" stroke-width="2"/>
+<text x="1004" y="101" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#A6ADC4" text-anchor="end" letter-spacing="0.08em">17 / 20</text>
+
+<circle cx="86" cy="215" r="6" fill="#D2FB73" stroke="none" stroke-width="2"/><text x="104" y="222" font-family="JetBrains Mono, ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="600" fill="#D2FB73" text-anchor="start" letter-spacing="0.16em">WHAT IS INSIDE</text>
+<text x="76" y="340" font-family="Sora" font-size="104" font-weight="800" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.045em">Everything,</text>
+<text x="76" y="456" font-family="Sora" font-size="104" font-weight="800" fill="#C4F24F" text-anchor="start" letter-spacing="-0.045em">in one chat.</text>
+<rect x="76" y="524" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="122" cy="576" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M114.86 576.34 L120.3 582.12 L129.82 569.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="587" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Voice learning</text>
+<rect x="556" y="524" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="602" cy="576" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M594.86 576.34 L600.3 582.12 L609.82 569.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="587" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Post ideas</text>
+<rect x="76" y="648" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="122" cy="700" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M114.86 700.34 L120.3 706.12 L129.82 693.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="711" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">AI refinement</text>
+<rect x="556" y="648" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="602" cy="700" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M594.86 700.34 L600.3 706.12 L609.82 693.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="711" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Preview and approval</text>
+<rect x="76" y="772" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="122" cy="824" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M114.86 824.34 L120.3 830.12 L129.82 817.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="835" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Scheduling in UTC</text>
+<rect x="556" y="772" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="602" cy="824" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M594.86 824.34 L600.3 830.12 L609.82 817.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="835" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Auto-publishing</text>
+<rect x="76" y="896" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="122" cy="948" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M114.86 948.34 L120.3 954.12 L129.82 941.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="959" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Telegram control</text>
+<rect x="556" y="896" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="602" cy="948" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M594.86 948.34 L600.3 954.12 L609.82 941.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="959" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">LinkedIn login</text>
+<rect x="76" y="1020" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="122" cy="1072" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M114.86 1072.34 L120.3 1078.12 L129.82 1065.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="158" y="1083" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Failed post alerts</text>
+<rect x="556" y="1020" width="448" height="104" rx="26" fill="#121522" stroke="#272D47" stroke-width="1.5"/>
+<circle cx="602" cy="1072" r="17" fill="#C4F24F" stroke="none" stroke-width="2"/><path d="M594.86 1072.34 L600.3 1078.12 L609.82 1065.88" fill="none" stroke="#06070B" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="638" y="1083" font-family="Sora" font-size="32" font-weight="600" fill="#F8F6F0" text-anchor="start" letter-spacing="-0.02em">Three plans</text>
+
+<line x1="76" y1="1232" x2="1004" y2="1232" stroke="#272D47" stroke-width="1.5" stroke-linecap="round" opacity="0.9"/>
+<text x="76" y="1280" font-family="Manrope" font-size="23" font-weight="600" fill="#A6ADC4" text-anchor="start" letter-spacing="-0.02em">AI LinkedIn ghostwriter</text>
+<text x="1004" y="1280" font-family="Manrope" font-size="23" font-weight="700" fill="#F8F6F0" text-anchor="end" letter-spacing="-0.02em">Start on Telegram →</text>
+</svg>
