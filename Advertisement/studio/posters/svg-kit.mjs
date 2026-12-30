@@ -35,6 +35,7 @@ export const C = {
   coral400: c.coral['400'],
   coral500: c.coral['500'],
   sky400: c.sky['400'],
+  sky500: c.sky['500'],
   white: c.white,
   muted: c.muted,
   success: c.success,
@@ -92,10 +93,13 @@ export function Circle(cx, cy, r, o = {}) {
 export function mark(x, y, size = 58) {
   const s = size / 64;
   return `<g transform="translate(${x}, ${y}) scale(${s})">
-  <rect width="64" height="64" rx="18" fill="#0F1736"/>
-  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke="#0A2BFF" stroke-opacity=".45" stroke-width="1.5"/>
-  <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke="#0A2BFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="48" cy="45.5" r="4.5" fill="#0084FF"/>
+  <defs>
+    <linearGradient id="vqm-l" x1="19" y1="17" x2="31.5" y2="45" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.volt500}"/><stop offset="1" stop-color="${C.sky500}"/></linearGradient>
+    <linearGradient id="vqm-r" x1="48" y1="18" x2="39" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.sky500}"/><stop offset="1" stop-color="${C.volt500}"/></linearGradient>
+    <mask id="vqm-gap"><rect width="64" height="64" fill="#fff"/><path d="M19 17 L31.5 45" fill="none" stroke="#000" stroke-width="16.5" stroke-linecap="round"/></mask>
+  </defs>
+  <path d="M39 44 L48 18" fill="none" stroke="url(#vqm-r)" stroke-width="9.5" stroke-linecap="round" mask="url(#vqm-gap)"/>
+  <path d="M19 17 L31.5 45" fill="none" stroke="url(#vqm-l)" stroke-width="13" stroke-linecap="round"/>
 </g>`;
 }
 

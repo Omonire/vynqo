@@ -44,31 +44,32 @@ Files are in `brand/`:
 | `brand/logo-wordmark.svg` | "vynqo" wordmark only, for places that already show the mark. |
 | `brand/logo.svg` | Full lockup: mark and wordmark side by side. |
 
-The mark is a dark rounded tile with a volt "V" stroke and a small violet dot. The "V" reads as a check and as a voice mark. It stands for two things Vynqo always does: write in your voice, and wait for your approval. The dot is the tap on the button.
+The mark is a blue-to-cyan gradient "V" built from two rounded strokes. The wider left stroke is Electric Blue to Cyan; the shorter right stroke sits behind it with a thin cut between the two. The "V" reads as a check and as a voice mark. It stands for two things Vynqo always does: write in your voice, and wait for your approval.
 
 ### Logo rules
 
 - Keep clear space around the logo equal to half the mark's width.
 - Minimum mark size: 24 px. Minimum full lockup width: 120 px.
-- Use the mark on dark ink, paper or volt backgrounds. Do not put the dark tile on black without a border glow (the supplied SVGs already include the border).
+- Use the mark on dark ink, paper or volt backgrounds. The mark has a transparent background and no tile, so it sits directly on the surface.
 - Do not stretch, rotate, re-colour or add shadows to the logo.
 - Do not write the name in all caps in text ("Vynqo", not "VYNQO"). In the wordmark itself it is lowercase.
 
 ## Colour
 
-The palette is built on ink (near-black), paper (warm off-white) and volt (a sharp lime). Violet is the second voice. Coral and sky are rare accents.
+The palette is built on ink (midnight navy), paper (cool off-white) and volt (electric blue). Violet is the second voice (bright blue). Cyan is the third (the mark gradient). Coral and sky are rare accents.
 
 | Role | Token | Hex | Use |
 | --- | --- | --- | --- |
-| Base | `color.ink.900` | `#0B0D14` | Page and poster backgrounds |
-| Deep | `color.ink.950` | `#06070B` | Text on volt, deep shadows |
-| Surface | `color.ink.800` | `#121522` | Cards, chat bubbles, panels |
-| Raised | `color.ink.700` | `#1B2033` | Inputs, chips, secondary buttons |
-| Border | `color.ink.600` | `#272D47` | Card and button outlines |
-| Paper | `color.paper.50` | `#F8F6F0` | Main text on dark, light posters |
-| Muted text | `color.muted` | `#A6ADC4` | Support text |
-| Volt | `color.volt.500` | `#C4F24F` | Primary action, highlights, the "V" |
-| Violet | `color.violet.500` | `#7E6BFF` | Secondary accent, the dot, gradients |
+| Base | `color.ink.900` | `#050816` | Page and poster backgrounds |
+| Deep | `color.ink.950` | `#02040A` | Text on volt, deep shadows |
+| Surface | `color.ink.800` | `#0A1028` | Cards, chat bubbles, panels |
+| Raised | `color.ink.700` | `#0F1736` | Inputs, chips, secondary buttons |
+| Border | `color.ink.600` | `#1A2450` | Card and button outlines |
+| Paper | `color.paper.50` | `#FFFFFF` | Main text on dark, light posters |
+| Muted text | `color.muted` | `#8A94B8` | Support text |
+| Volt | `color.volt.500` | `#0A2BFF` | Primary action, highlights, the "V" |
+| Violet | `color.violet.500` | `#0084FF` | Secondary accent, gradients |
+| Cyan | `color.sky.500` | `#00CFFF` | The mark gradient, bright accents |
 | Coral | `color.coral.500` | `#FF6F4D` | Rare callouts on light backgrounds |
 | Sky | `color.sky.400` | `#7FD9FF` | Rare data accents |
 
@@ -82,11 +83,11 @@ Contrast: ink text on volt, and paper text on ink, pass WCAG AA for body text. D
 
 | Role | Font | Weights | Notes |
 | --- | --- | --- | --- |
-| Display | Sora | 600, 700, 800 | Headlines, prices, big numbers. Letter spacing -0.02em to -0.05em. |
-| Body and UI | Manrope | 400, 500, 600, 700 | Paragraphs, buttons, chat text. |
-| Code | System monospace stack | 500, 600 | Telegram commands and small labels only. |
+| Display | Plus Jakarta Sans | 600, 700, 800 | Headlines, prices, big numbers. Letter spacing -0.02em to -0.05em. |
+| Body and UI | Inter | 400, 500, 600, 700 | Paragraphs, buttons, chat text. |
+| Code | IBM Plex Mono | 400, 500, 600, 700 | Telegram commands and small labels only. |
 
-Both fonts are variable fonts stored in `brand/fonts/` (`Sora.ttf`, `Manrope.ttf`) and served at `/brand/fonts/`. They are free Google Fonts under the SIL Open Font License.
+The fonts are stored in `brand/fonts/` (`PlusJakartaSans.ttf`, `Inter.ttf`, `IBMPlexMono.ttf`) and served at `/brand/fonts/`. They are free Google Fonts under the SIL Open Font License.
 
 Rules:
 

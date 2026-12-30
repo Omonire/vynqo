@@ -77,15 +77,21 @@ function Mark({ size = 96 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" style={{ display: 'block' }}>
       <defs>
-        <linearGradient id="vq-tile" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#1B2033" />
-          <stop offset="1" stopColor="#06070B" />
+        <linearGradient id="vq-mark-l" x1="19" y1="17" x2="31.5" y2="45" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor={VOLT} />
+          <stop offset="1" stopColor={c.sky['500']} />
         </linearGradient>
+        <linearGradient id="vq-mark-r" x1="48" y1="18" x2="39" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor={c.sky['500']} />
+          <stop offset="1" stopColor={VOLT} />
+        </linearGradient>
+        <mask id="vq-mark-gap">
+          <rect width="64" height="64" fill="#fff" />
+          <path d="M19 17 L31.5 45" fill="none" stroke="#000" strokeWidth="16.5" strokeLinecap="round" />
+        </mask>
       </defs>
-      <rect width="64" height="64" rx="18" fill="url(#vq-tile)" />
-      <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="16.75" fill="none" stroke={VOLT} strokeOpacity="0.4" strokeWidth="1.5" />
-      <path d="M16.5 19.5 L27.5 44 L46.5 18.5" fill="none" stroke={VOLT} strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="48" cy="45.5" r="4.5" fill={VIOLET} />
+      <path d="M39 44 L48 18" fill="none" stroke="url(#vq-mark-r)" strokeWidth="9.5" strokeLinecap="round" mask="url(#vq-mark-gap)" />
+      <path d="M19 17 L31.5 45" fill="none" stroke="url(#vq-mark-l)" strokeWidth="13" strokeLinecap="round" />
     </svg>
   );
 }

@@ -24,6 +24,7 @@
   --vq-color-coral-400: #FF9578;
   --vq-color-coral-500: #FF6F4D;
   --vq-color-sky-400: #7FD9FF;
+  --vq-color-sky-500: #00CFFF;
   --vq-color-white: #FFFFFF;
   --vq-color-muted: #8A94B8;
   --vq-color-success: #5BE49B;
@@ -101,6 +102,7 @@
   --vq-shadow-glow-volt: 0 0 0 1px rgba(10, 43, 255, 0.35), 0 12px 48px rgba(10, 43, 255, 0.22);
   --vq-shadow-glow-violet: 0 12px 48px rgba(0, 132, 255, 0.35);
   --vq-gradient-signal: linear-gradient(120deg, #0A2BFF 0%, #0084FF 100%);
+  --vq-gradient-mark: linear-gradient(135deg, #0A2BFF 0%, #00CFFF 100%);
   --vq-gradient-dusk: linear-gradient(160deg, #050816 0%, #0F1736 55%, #001599 100%);
   --vq-gradient-ember: linear-gradient(135deg, #FF9578 0%, #FF6F4D 100%);
   --vq-gradient-glow-volt: radial-gradient(circle at 50% 0%, rgba(10, 43, 255, 0.28), transparent 62%);
