@@ -54,7 +54,7 @@ All 20 are listed with their headline and best use in `docs/marketing-kit.md`. Q
 | 19 | `posters/vynqo-poster-19.png` | Posting takes minutes. Or one message. |
 | 20 | `posters/vynqo-poster-20.png` | Start posting from Telegram. |
 
-PNG files are the ones to post. SVG files are the editable, lightweight source. They refer to Sora, Manrope and JetBrains Mono by name, so open them where those fonts are installed (the fonts are in `brand/fonts/`) or run the poster build with `SVG_EMBED_FONTS=1` to write self-contained SVGs with the fonts embedded as base64.
+PNG files are the ones to post. SVG files are the editable, lightweight source. They refer to Plus Jakarta Sans, Inter and IBM Plex Mono by name, so open them where those fonts are installed (the fonts are in `brand/fonts/`) or run the poster build with `SVG_EMBED_FONTS=1` to write self-contained SVGs with the fonts embedded as base64.
 
 ## The promo videos
 
@@ -110,7 +110,7 @@ The zip has one top folder, `vynqo-ad-assets/`:
 - `posters/vynqo-poster-01.png` ... `-20.png`: the 20 finished posters (1080 x 1350)
 - `posters/src/vynqo-poster-01.svg` ... `-20.svg`: the SVG sources
 - `video/`: both MP4 videos, both poster JPGs, and `vynqo-promo.wav`
-- `brand/`: `logo.svg`, `logo-mark.svg`, `logo-wordmark.svg`, `tokens.json`, `tokens.css`, and `fonts/` (Sora, Manrope, JetBrains Mono)
+- `brand/`: `logo.svg`, `logo-mark.svg`, `logo-wordmark.svg`, `tokens.json`, `tokens.css`, and `fonts/` (Plus Jakarta Sans, Inter, IBM Plex Mono)
 
 The script uses only Node built-ins and reads the files already in the repo. It does not need Playwright, ffmpeg or `npm install`. The `export/` folder is in `.gitignore`, so the zip is not committed.
 
